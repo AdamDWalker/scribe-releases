@@ -3,6 +3,20 @@
     <channel>
         <title>scribe</title>
         <item>
+            <title>2.15.1</title>
+            <pubDate>Sun, 01 Nov 2026 22:32:23 +0000</pubDate>
+            <sparkle:version>408</sparkle:version>
+            <sparkle:shortVersionString>2.15.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p><em>Saved articles show their images again.</em></p>
+<ul>
+  <li>Fixed: the images an article saves beside it never showed in the reader (every article read as text only), because the reader had no permission to read them; it loads articles a different way now.</li>
+  <li>Fixed: on pages built with React (Substack, among others) some images kept a second, web-only address that the reader followed instead of the saved copy; it's taken out on import, and at the next launch for articles already saved.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/AdamDWalker/scribe-releases/releases/download/v2.15.1/Scribe-2.15.1.zip" length="11033565" type="application/octet-stream" sparkle:edSignature="ahgit02ZjrhalHg60LXKXT99VqbGqXB62KlVv+27xK4cMIUCBEECWlztEldM5pMHIG/JjQC55IDC/8pPixLcAg=="/>
+        </item>
+        <item>
             <title>2.15.0</title>
             <pubDate>Sat, 31 Oct 2026 10:07:21 +0000</pubDate>
             <sparkle:version>404</sparkle:version>
@@ -55,20 +69,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://github.com/AdamDWalker/scribe-releases/releases/download/v2.14.0/Scribe-2.14.0.zip" length="10893186" type="application/octet-stream" sparkle:edSignature="N6Zy7qPVkvhsnVBH+VkX6sFAg2gZT/EzDHYcCkMGvmhkNLHjPNAi2LsD7IhXgzyLr0ePRQHjVsybEXMiWqu/Dg=="/>
-        </item>
-        <item>
-            <title>2.13.1</title>
-            <pubDate>Fri, 30 Oct 2026 19:07:02 +0000</pubDate>
-            <sparkle:version>356</sparkle:version>
-            <sparkle:shortVersionString>2.13.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<p><em>Shelves no longer leave their first book standing up.</em></p>
-<ul>
-  <li>Fixed: after clicking a shelf, its first book stayed lifted with its title showing, even with the pointer elsewhere. The keyboard highlight now shows only once you use the arrow keys or Tab to the shelf.</li>
-  <li>A long shelf (in the Catalogue's shelf view or a category) keeps one height as you scroll it, sized for its tallest book, instead of depending on which books are on screen.</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/AdamDWalker/scribe-releases/releases/download/v2.13.1/Scribe-2.13.1.zip" length="10843648" type="application/octet-stream" sparkle:edSignature="jnFgSi0W5L+zTANCGQ4XycUoznOeZeGoSeqgVp0PXRgwQLmrl8iaLQsMBB4T5BePTbjMD5gqWA4rzZ2jI5hGAw=="/>
         </item>
     </channel>
 </rss>
