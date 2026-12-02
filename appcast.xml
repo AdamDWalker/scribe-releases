@@ -3,6 +3,23 @@
     <channel>
         <title>scribe</title>
         <item>
+            <title>2.15.2</title>
+            <pubDate>Wed, 02 Dec 2026 12:06:10 +0000</pubDate>
+            <sparkle:version>416</sparkle:version>
+            <sparkle:shortVersionString>2.15.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p><em>A large library stays quick: the Catalogue, saving your place and filing no longer slow down as it grows.</em></p>
+<ul>
+  <li>The Catalogue opens, searches and filters at once in a library of thousands of pieces: it now draws only the rows and shelves near the window, where before it drew every one each time the results changed.</li>
+  <li>Search results and facet counts are worked out in the background, so typing never waits on them.</li>
+  <li>Faster: saving your reading place, marking a piece read or a favourite, filing it and deleting it no longer wait for the whole library to be read again. With thousands of pieces each of those used to hold Scribe up for a moment; now they don't.</li>
+  <li>While a piece is open, the page behind it is left alone instead of being worked out again every time your place is saved. It catches up as you close the piece.</li>
+  <li>Today, Categories, Highlights, the Info drawer and the Aa panel look a piece up directly instead of searching the whole library each time they draw.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/AdamDWalker/scribe-releases/releases/download/v2.15.2/Scribe-2.15.2.zip" length="11097758" type="application/octet-stream" sparkle:edSignature="+kRIqX5oRrnqwC7NEEOMKxSXcrnU5jgav9zQJ4f7SjURRxa55046BIAcu9c+Nc0SMMfmGmIa+VBwT7nF5f3rDw=="/>
+        </item>
+        <item>
             <title>2.15.1</title>
             <pubDate>Sun, 01 Nov 2026 22:32:23 +0000</pubDate>
             <sparkle:version>408</sparkle:version>
@@ -43,32 +60,6 @@
 </ul>
 ]]></description>
             <enclosure url="https://github.com/AdamDWalker/scribe-releases/releases/download/v2.15.0/Scribe-2.15.0.zip" length="11030864" type="application/octet-stream" sparkle:edSignature="BLUvUn3c4Nq/HvgXfkQhavOrOknLecmmZ4LoysXiii3DpLmFCHRDnZ/mV71C38bkABUExEs5V7gi0ZZvjw1eBw=="/>
-        </item>
-        <item>
-            <title>2.14.0</title>
-            <pubDate>Sat, 31 Oct 2026 09:45:14 +0000</pubDate>
-            <sparkle:version>384</sparkle:version>
-            <sparkle:shortVersionString>2.14.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<p><em>A fixes release: Scribe launches and reads faster in a large library, saves your place without reloading everything, checks the library file before backing it up, refuses copy-protected and fixed-layout books with a reason, resumes interrupted saves, and reopens where you left off.</em></p>
-<ul>
-  <li>Fixed: every launch read the full text of every saved article for a one-time image repair that had already run. Launch now reads two small columns, and only when the repair is still owed.</li>
-  <li>Fixed: links were fetched with no browser identity, so some sites served a different page than Safari would, or none. Scribe now asks for pages as Safari does, in your languages.</li>
-  <li>Fixed: saving a very long PDF stored and indexed its whole text. PDFs now keep the same amount of searchable text as books (their first two megabytes), so the library file stays small and search stays quick.</li>
-  <li>Fixed: opening a large PDF or a long article read the file on the main thread, freezing the window and the reader's opening animation for a moment. Files and a book's chapters now load in the background, with the placeholder shown until they're ready.</li>
-  <li>Fixed: switching quickly from one piece to another could show the first piece's content in the second.</li>
-  <li>Fixed: Scribe saved your place on nearly every scroll step and page turn, and each save made the whole library reload behind the reader. Your place is now saved every few seconds while you read, and at once when you close a piece, switch to another, or leave Scribe.</li>
-  <li>Scribe now runs SQLite's quick check of the library file at launch, before the weekly backup. If the file has a problem, a notice says so and that week's backup is skipped, so the last good copy is kept.</li>
-  <li>Fixed: a copy-protected EPUB (from Apple Books, Adobe Digital Editions or a library's LCP loan) saved as a book of blank pages. Scribe now says it's copy-protected and can't be opened, instead of saving it.</li>
-  <li>Fixed-layout books (comics, picture books, some textbooks) are refused with a clear message rather than saved as badly flowed pages.</li>
-  <li>Fixed: quitting Scribe while a batch of links or files was still saving lost the ones that hadn't finished. The next launch now offers to resume them, from the Save sheet or the pill in the top bar.</li>
-  <li>Fixed: if something else had the library file open for a moment (a backup copying it, Finder, a second copy of Scribe), Scribe gave up at once. It now waits up to five seconds.</li>
-  <li>Developer builds: Xcode previews open a throwaway library instead of the real one, so rendering a preview can't migrate or back up your library.</li>
-  <li>Right-click a highlight in Highlights or the reader's notes rail and choose "Copy with Citation" to copy it as a quote with the piece's title, author, source, year and link, ready to paste.</li>
-  <li>Scribe now reopens on the tab, category or piece you had open when you quit. Turn this off in Settings ▸ Reading ("Open Scribe where I left off").</li>
-</ul>
-]]></description>
-            <enclosure url="https://github.com/AdamDWalker/scribe-releases/releases/download/v2.14.0/Scribe-2.14.0.zip" length="10893186" type="application/octet-stream" sparkle:edSignature="N6Zy7qPVkvhsnVBH+VkX6sFAg2gZT/EzDHYcCkMGvmhkNLHjPNAi2LsD7IhXgzyLr0ePRQHjVsybEXMiWqu/Dg=="/>
         </item>
     </channel>
 </rss>
